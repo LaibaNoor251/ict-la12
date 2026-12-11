@@ -1,2 +1,1 @@
-Git is a distributed version control system that tracks changes to files. 
-Git lets many developpers word on the same project safely.
+Git is a distributed version control system that tracks changes to files.
